@@ -1,5 +1,3 @@
-## Setup environment in a new computer
-
 Make sure to have git installed, then:
 
 1. Clone your github repository

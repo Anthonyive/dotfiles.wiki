@@ -47,7 +47,6 @@ Typing `dotfiles` commands every time is not fun. Also you may miss the convenie
 ```zsh
 # Dotfiles backup aliases
 alias dotfiles='git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
-alias d='dotfiles'
 # remap git aliases `g*` to `d g*` for dotfiles
 # e.g. `gst` -> `d gst`
 alias d='d ' # expand aliases after d

@@ -1,1 +1,0 @@
-The purpose of this wiki page is to explain what does all the dotfiles use for.
